@@ -6,14 +6,14 @@
     <description>Recent content in 文章列表 on DMIT中文指南</description>
     <generator>Hugo -- 0.147.6</generator>
     <language>zh</language>
-    <lastBuildDate>Fri, 30 Oct 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://dmitvps.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>DMIT 库存监控（补货规律、抢购技巧）与现货购买指南</title>
+      <title>DMIT 补货与库存查询：洛杉矶 AS3 Pro、Tier 1 怎么选？</title>
       <link>https://dmitvps.github.io/posts/guides/dmit-stock-and-restock-guide/</link>
       <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
       <guid>https://dmitvps.github.io/posts/guides/dmit-stock-and-restock-guide/</guid>
-      <description>DMIT经常缺货买不到？本文实时汇总2026年DMIT洛杉矶、香港、东京三大机房在售现货与缺货状态，深度解析官方补货规律、释放订单捡漏时间点，分享余额预充防风控秒杀技巧，并提供缺货时的最优平替选型方案。</description>
+      <description>DMIT 洛杉矶 AS3 补货后，Pro TINY、Tier 1 TINY 和年付 WEE 适合谁？对比线路、内存、流量与付款周期，查看洛杉矶、香港、东京库存查询入口，以及下单时显示缺货的处理方法。</description>
     </item>
     <item>
       <title>DMIT 香港 Eyeball 系列重新上线，附全国延迟与硬件实测</title>
@@ -30,11 +30,11 @@
       <description>DMIT 官方发布 8·26 网络安全公告，披露黑客利用部分用户 VPS 上的开放 SNI 代理作为跳板，向 OpenAI / Cloudflare 发起近 100 Gbps 组织化滥用请求。本文深度解读事件经过、官方检测与处置标准（关机/追责），并提供详细的 VPS 端口自查与防火墙加固教程，帮助大家保护实例与流量安全。</description>
     </item>
     <item>
-      <title>DMIT 洛杉矶 AS3 系列补货：Pro / EB / T1 全部上架可下单</title>
+      <title>2026 年 8 月 DMIT 洛杉矶 AS3 补货记录（Pro、EB、T1）</title>
       <link>https://dmitvps.github.io/posts/news/dmit-lax-as3-restock-aug-2026/</link>
       <pubDate>Fri, 14 Aug 2026 00:00:00 +0000</pubDate>
       <guid>https://dmitvps.github.io/posts/news/dmit-lax-as3-restock-aug-2026/</guid>
-      <description>DMIT 洛杉矶机房把最新一批硬件全部上架完成，AS3 系列的 Pro、Eyeball、T1 三条产品线均已恢复销售，Pro 系列月付低至 $10.90 起、全系 Premium 优化线路。这是 5 月全线停售的收尾，也可能是短期内最后一波库存，本文附最新配置价格表与下单建议（推荐支付宝，退款无手续费）。</description>
+      <description>记录 2026 年 8 月 DMIT 洛杉矶机房 AS3 三个系列的补货情况和当时的 Pro 配置、价格，附当前库存和选购入口。</description>
     </item>
     <item>
       <title>DMIT 旧版 154 开头 IP 收费调整通知及免费更换指南</title>
@@ -51,7 +51,7 @@
       <description>详细介绍DMIT VPS的退款政策、申请条件、操作流程和注意事项。基于实际退款经验，为用户提供完整的退款指南，帮助你了解何时可以申请退款以及如何正确操作。</description>
     </item>
     <item>
-      <title>DMIT 突发紧急通知，因资源极度紧缺暂时暂停所有产品销售</title>
+      <title>2026 年 5 月 DMIT 暂停销售公告与扩容进度回顾</title>
       <link>https://dmitvps.github.io/posts/news/dmit-suspends-all-sales-may-2026/</link>
       <pubDate>Fri, 15 May 2026 00:00:00 +0000</pubDate>
       <guid>https://dmitvps.github.io/posts/news/dmit-suspends-all-sales-may-2026/</guid>
@@ -170,11 +170,11 @@
       <description>深度测评 DMIT 洛杉矶 Premium 入门套餐的网络性能、硬件配置和使用体验，包含详细的速度测试、稳定性分析和性价比评估，帮助你了解这款 VPS 是否值得购买。</description>
     </item>
     <item>
-      <title>DMIT 洛杉矶 Premium 网络深度实测（含最新线路与延迟实测）</title>
+      <title>DMIT 洛杉矶 Premium 网络实测（三网路由与晚高峰延迟）</title>
       <link>https://dmitvps.github.io/posts/reviews/dmit-los-angeles-premium-network/</link>
       <pubDate>Fri, 08 Aug 2025 00:00:00 +0000</pubDate>
       <guid>https://dmitvps.github.io/posts/reviews/dmit-los-angeles-premium-network/</guid>
-      <description>2026最新深度实测DMIT洛杉矶Premium机房网络表现，包括三网（电信CN2 GIA、联通9929、移动CMIN2）去程回程路由分析、晚高峰丢包与ping延迟测试、4K播放实测，为选择DMIT服务器提供一手真实参考数据。</description>
+      <description>2025 年 8 月洛杉矶 Premium 三网去回程路由、晚高峰延迟与播放测试记录，附 AS3 Pro TINY 月付参考价及选购入口。</description>
     </item>
   </channel>
 </rss>
